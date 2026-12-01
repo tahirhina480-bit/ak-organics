@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<title>AK Organics — 100% Organic Hair Oil, Toner & Shampoo | Pakistan</title>
+<meta name="description" content="AK Organics: slow-cooked herbal Hair Oil, Hair Toner & Hair Shampoo made with real herbs. No sulfate, no silicone, no parabens. Order on WhatsApp — Cash on Delivery nationwide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#5a6248; --olive-dark:#454c36; --olive-deep:#2f3524; --olive-soft:#7a8464;
+  --cream:#f8f4ea; --cream-2:#f0e9d8; --paper:#fffdf7;
+  --gold:#c19a3f; --gold-soft:#e7d194;
+  --ink:#2b2f22; --muted:#6d7261;
+  --wa:#25d366; --wa-dark:#1da851;
+  --radius:18px; --shadow:0 14px 34px rgba(47,53,36,.14);
+  --header-h:68px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+section{scroll-margin-top:calc(var(--header-h) + 14px)}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.18;color:var(--olive-deep)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:999px;padding:13px 26px;font-size:15px;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:none}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 22px rgba(37,211,102,.35)}
+.btn-wa:hover{background:var(--wa-dark);transform:translateY(-2px)}
+.btn-olive{background:var(--olive);color:#fff}
+.btn-olive:hover{background:var(--olive-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--olive-deep);border:2px solid var(--olive)}
+.btn-ghost:hover{background:var(--olive);color:#fff;transform:translateY(-2px)}
+.btn-sm{padding:10px 20px;font-size:14px}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--olive-deep);color:var(--cream);font-size:13px;font-weight:700;letter-spacing:.02em}
+.topbar .wrap{display:flex;justify-content:center;gap:14px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;text-align:center}
+.topbar span{display:inline-flex;align-items:center;gap:6px}
+.topbar .dot{color:var(--gold-soft)}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(248,244,234,.92);backdrop-filter:blur(10px);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 6px 24px rgba(47,53,36,.16)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .leaf-badge{width:42px;height:42px;border-radius:50%;background:var(--olive);display:grid;place-items:center;color:var(--cream)}
+.logo .leaf-badge svg{width:24px;height:24px}
+.logo b{font-family:'Fraunces',serif;font-size:22px;letter-spacing:.04em;color:var(--olive-deep);display:block;line-height:1}
+.logo small{font-size:10.5px;letter-spacing:.34em;font-weight:800;color:var(--gold);text-transform:uppercase}
+.nav-links{display:flex;gap:26px;font-weight:700;font-size:15px}
+.nav-links a{position:relative;padding:4px 0;color:var(--olive-deep)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.nav .btn{padding:10px 20px}
+.burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.burger svg{width:28px;height:28px;color:var(--olive-deep)}
+@media(max-width:900px){
+  .nav-links{position:absolute;top:var(--header-h);left:0;right:0;background:var(--paper);flex-direction:column;gap:0;padding:10px 20px 18px;box-shadow:0 18px 30px rgba(47,53,36,.16);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 0;border-bottom:1px solid var(--cream-2)}
+  .burger{display:block}
+  .nav .btn{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(160deg,var(--cream) 0%,var(--cream-2) 58%,#e6ddc4 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:64px;position:relative;z-index:2}
+.hero-leaf{position:absolute;color:var(--olive-soft);opacity:.16;pointer-events:none;animation:drift 9s ease-in-out infinite}
+.hero-leaf svg{width:100%;height:100%}
+.leaf-a{width:120px;height:120px;top:26px;left:-30px;transform:rotate(-24deg)}
+.leaf-b{width:80px;height:80px;bottom:36px;left:42%;animation-delay:-3s;transform:rotate(30deg)}
+.leaf-c{width:150px;height:150px;top:-40px;right:6%;animation-delay:-6s;transform:rotate(140deg)}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-16px) rotate(var(--r,0deg))}}
+.leaf-a{--r:-24deg}.leaf-b{--r:30deg}.leaf-c{--r:140deg}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--gold-soft);color:var(--olive-dark);font-weight:800;font-size:13px;padding:7px 15px;border-radius:999px;box-shadow:0 6px 16px rgba(47,53,36,.08)}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:700;margin:18px 0 6px}
+.hero h1 em{font-style:normal;color:var(--olive);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:var(--gold-soft);opacity:.55;z-index:-1;border-radius:4px}
+.hero .sub{font-size:17.5px;color:var(--muted);max-width:520px;margin:12px 0 26px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-points{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:14px;font-weight:700;color:var(--olive-dark)}
+.hero-points span{display:inline-flex;gap:7px;align-items:center}
+.hero-points svg{width:17px;height:17px;color:var(--gold)}
+.hero-media{position:relative}
+.hero-media .frame{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.2deg)}
+.hero-media img{width:100%;height:520px;object-fit:cover}
+.chip{position:absolute;background:#fff;border-radius:14px;box-shadow:0 12px 28px rgba(47,53,36,.2);padding:10px 16px;font-weight:800;font-size:14px;color:var(--olive-deep);display:flex;align-items:center;gap:9px;animation:bob 5s ease-in-out infinite}
+.chip .ic{font-size:19px}
+.chip-1{top:26px;left:-24px}
+.chip-2{bottom:34px;right:-16px;animation-delay:-2.5s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:38px;gap:30px}
+  .hero-media img{height:420px}
+  .chip-1{left:6px}.chip-2{right:6px}
+}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--olive);color:var(--cream);overflow:hidden;padding:11px 0;transform:rotate(0)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scrollX 30s linear infinite}
+.marquee-track span{font-weight:800;letter-spacing:.14em;font-size:13.5px;text-transform:uppercase;padding:0 14px;white-space:nowrap}
+.marquee-track i{color:var(--gold-soft);font-style:normal}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+.section{padding:76px 0}
+.section.alt{background:var(--paper)}
+.section-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.section-head .kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.section-head h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+.section-head p{color:var(--muted);margin-top:10px;font-size:16.5px}
+
+/* trust */
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.trust-card{background:#fff;border:1px solid var(--cream-2);border-radius:var(--radius);padding:24px 20px;text-align:center;transition:transform .3s,box-shadow .3s}
+.trust-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.trust-card .ic{width:54px;height:54px;margin:0 auto 12px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-size:25px}
+.trust-card h3{font-size:17px;margin-bottom:5px}
+.trust-card p{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* routine */
+.routine-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.routine-card{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 26px rgba(47,53,36,.12);min-height:340px;display:flex;align-items:flex-end;color:#fff}
+.routine-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.routine-card:hover img{transform:scale(1.07)}
+.routine-card .rc-body{position:relative;z-index:2;padding:22px;background:linear-gradient(transparent,rgba(34,39,25,.88) 55%);width:100%}
+.routine-card .step{position:absolute;top:16px;left:16px;z-index:2;background:var(--gold);color:#fff;font-weight:800;font-size:13px;padding:6px 13px;border-radius:999px;letter-spacing:.06em}
+.routine-card h3{color:#fff;font-size:21px}
+.routine-card p{font-size:14.5px;opacity:.92}
+.routine-card a{color:var(--gold-soft);font-weight:800;font-size:14.5px}
+@media(max-width:900px){.routine-grid{grid-template-columns:1fr}}
+
+/* product cards */
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.p-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--cream-2);display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.p-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.p-card .p-img{overflow:hidden;position:relative}
+.p-card .p-img img{width:100%;height:300px;object-fit:cover;transition:transform .8s}
+.p-card:hover .p-img img{transform:scale(1.08)}
+.p-tag{position:absolute;top:14px;left:14px;background:var(--olive);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.p-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.p-body h3{font-size:21px}
+.p-size{font-size:13.5px;font-weight:800;color:var(--gold);letter-spacing:.05em;text-transform:uppercase}
+.p-desc{font-size:15px;color:var(--muted);flex:1}
+.p-price{font-family:'Fraunces',serif;font-size:26px;font-weight:700;color:var(--olive-deep)}
+.p-price small{font-size:13px;font-family:'Nunito Sans',sans-serif;color:var(--muted);font-weight:700}
+.p-actions{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.p-actions .btn{flex:1;justify-content:center}
+.p-actions .btn-ghost{flex:0 1 auto}
+@media(max-width:900px){.products-grid{grid-template-columns:1fr}}
+
+/* product detail */
+.detail{display:grid;grid-template-columns:1fr 1.1fr;gap:42px;align-items:start;padding:56px 0;border-bottom:1px solid var(--cream-2)}
+.detail:last-child{border-bottom:none}
+.detail-media{position:sticky;top:calc(var(--header-h) + 18px)}
+.detail-media .main-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.detail-media .main-img img{width:100%;height:460px;object-fit:cover}
+.detail-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.detail-thumbs img{width:100%;height:150px;object-fit:cover;border-radius:14px;border:3px solid #fff;box-shadow:0 8px 18px rgba(47,53,36,.12)}
+.detail h3{font-size:30px}
+.detail .d-size{color:var(--gold);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:13.5px;margin:4px 0 10px}
+.detail .d-lead{color:var(--muted);font-size:16.5px}
+.detail .d-price{display:flex;align-items:baseline;gap:12px;margin:16px 0}
+.detail .d-price b{font-family:'Fraunces',serif;font-size:32px;color:var(--olive-deep)}
+.detail .d-price span{font-size:14px;color:var(--muted);font-weight:700}
+.why-list{list-style:none;margin:14px 0 4px;display:grid;gap:9px}
+.why-list li{display:flex;gap:10px;font-size:15.5px}
+.why-list li::before{content:"🌿";flex:none}
+.ing-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ing{background:var(--cream);border:1px solid var(--cream-2);border-radius:13px;padding:12px 14px}
+.ing b{display:block;font-size:14.5px;color:var(--olive-deep)}
+.ing span{font-size:13.5px;color:var(--muted)}
+.promise{margin-top:18px;background:var(--olive);color:var(--cream);border-radius:14px;padding:16px 18px;font-size:15px}
+.promise b{color:var(--gold-soft)}
+@media(max-width:900px){.detail{grid-template-columns:1fr;gap:24px}.detail-media{position:static}.detail-media .main-img img{height:360px}.ing-grid{grid-template-columns:1fr}}
+
+/* accordion */
+.accordion{margin-top:18px;border:1px solid var(--cream-2);border-radius:14px;overflow:hidden;background:#fff}
+.acc-item + .acc-item{border-top:1px solid var(--cream-2)}
+.acc-btn{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:15.5px;color:var(--olive-deep);text-align:left}
+.acc-btn .chev{transition:transform .35s;color:var(--gold);font-size:18px}
+.acc-item.open .acc-btn .chev{transform:rotate(180deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.acc-panel-inner{padding:0 18px 18px;font-size:15px;color:var(--muted)}
+.acc-panel ol{margin-left:18px;display:grid;gap:6px}
+.acc-panel ul{margin-left:18px;display:grid;gap:6px}
+
+/* gift banner */
+.gift{background:linear-gradient(120deg,var(--olive-dark),var(--olive) 60%,var(--olive-soft));border-radius:26px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;color:#fff;box-shadow:var(--shadow)}
+.gift-body{padding:44px 40px}
+.gift-body .kicker{color:var(--gold-soft);font-weight:800;letter-spacing:.26em;font-size:12.5px;text-transform:uppercase}
+.gift-body h2{color:#fff;font-size:clamp(26px,3.4vw,38px);margin:10px 0 12px}
+.gift-body p{opacity:.94;font-size:16.5px}
+.gift-body .btn{margin-top:22px;background:#fff;color:var(--olive-deep)}
+.gift-body .btn:hover{background:var(--gold-soft)}
+.gift img{width:100%;height:100%;object-fit:cover;min-height:300px}
+@media(max-width:900px){.gift{grid-template-columns:1fr}.gift-body{padding:32px 24px}}
+
+/* bundles */
+.bundles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.b-card{background:#fff;border:2px solid var(--cream-2);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s;position:relative}
+.b-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.b-card.featured{border-color:var(--gold)}
+.b-flag{position:absolute;top:14px;right:14px;z-index:3;background:var(--gold);color:#fff;font-weight:800;font-size:12.5px;padding:6px 13px;border-radius:999px;letter-spacing:.04em}
+.b-card img{width:100%;height:230px;object-fit:cover}
+.b-body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.b-body h3{font-size:20px}
+.b-inc{list-style:none;font-size:14.5px;color:var(--muted);display:grid;gap:5px;flex:1}
+.b-inc li::before{content:"✓ ";color:var(--olive);font-weight:800}
+.b-inc li.gift-line{color:var(--olive-dark);font-weight:800}
+.b-price{font-family:'Fraunces',serif;font-size:27px;font-weight:700;color:var(--olive-deep)}
+.b-price small{display:block;font-family:'Nunito Sans',sans-serif;font-size:13px;color:var(--muted);font-weight:700}
+.b-body .btn{justify-content:center}
+@media(max-width:900px){.bundles-grid{grid-template-columns:1fr}}
+
+/* how it's made */
+.made-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.made-media{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.made-media figure{border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(47,53,36,.14)}
+.made-media img{width:100%;height:270px;object-fit:cover}
+.made-media video{width:100%;height:270px;object-fit:cover;display:block;background:#000}
+.made-media figcaption{font-size:13px;font-weight:700;color:var(--muted);padding:9px 12px;background:#fff}
+.made-copy h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:14px}
+.made-copy p{color:var(--muted);font-size:16.5px;margin-bottom:14px}
+.made-steps{list-style:none;display:grid;gap:14px;margin-top:8px}
+.made-steps li{display:flex;gap:14px}
+.made-steps .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--olive);color:#fff;font-weight:800;display:grid;place-items:center;font-family:'Fraunces',serif}
+.made-steps b{display:block;color:var(--olive-deep)}
+.made-steps span{font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.made-grid{grid-template-columns:1fr}}
+
+/* reviews */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.r-card{background:#fff;border:1px solid var(--cream-2);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.r-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.r-card .q{font-family:'Fraunces',serif;font-size:38px;line-height:.6;color:var(--gold)}
+.r-card p{font-size:15px;color:#454a3a;flex:1}
+.r-who{display:flex;align-items:center;gap:11px}
+.r-ava{width:42px;height:42px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-weight:800;font-family:'Fraunces',serif}
+.r-who b{display:block;font-size:15px;color:var(--olive-deep)}
+.r-who span{font-size:13px;color:var(--gold);font-weight:700}
+.r-photo{padding:0;overflow:hidden}
+.r-photo img{width:100%;height:100%;min-height:250px;object-fit:cover}
+.r-photo .cap{padding:14px 18px;font-size:14px;color:var(--muted)}
+@media(max-width:900px){.reviews-grid{grid-template-columns:1fr}}
+
+/* videos */
+.videos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.v-card{border-radius:var(--radius);overflow:hidden;background:#000;box-shadow:0 10px 24px rgba(47,53,36,.16);position:relative}
+.v-card video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.v-card .v-cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(20,24,14,.82));color:#fff;font-weight:800;font-size:14.5px;pointer-events:none}
+@media(max-width:900px){.videos-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.videos-grid{grid-template-columns:1fr}}
+
+/* how to order */
+.order-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.o-step{background:#fff;border:1px solid var(--cream-2);border-radius:var(--radius);padding:28px 22px}
+.o-step .n{width:52px;height:52px;margin:0 auto 13px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-size:24px}
+.o-step h3{font-size:18px;margin-bottom:6px}
+.o-step p{font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.order-steps{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--olive-deep);color:#dfe3d2;padding:60px 0 0;margin-top:0}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:44px}
+footer h4{color:#fff;font-family:'Fraunces',serif;font-size:18px;margin-bottom:14px}
+footer a{opacity:.85;font-size:15px}
+footer a:hover{opacity:1;color:var(--gold-soft)}
+.f-links{list-style:none;display:grid;gap:9px}
+.f-brand p{font-size:14.5px;opacity:.85;margin-top:12px;max-width:300px}
+.socials{display:flex;gap:11px;margin-top:18px}
+.socials a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;opacity:1;transition:background .3s,transform .3s}
+.socials a:hover{background:var(--gold);transform:translateY(-3px)}
+.socials svg{width:19px;height:19px;fill:#fff}
+.f-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;text-align:center;font-size:13.5px;opacity:.75}
+@media(max-width:900px){.f-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.f-grid{grid-template-columns:1fr}}
+
+/* floating WA */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:80;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px rgba(37,211,102,.45);transition:transform .3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:31px;height:31px;fill:#fff}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+
+/* reveal animations */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.2s}.reveal-d3{transition-delay:.3s}
+.hero-anim{animation:fadeUp .9s ease both}
+.hero-anim.d1{animation-delay:.12s}.hero-anim.d2{animation-delay:.24s}.hero-anim.d3{animation-delay:.36s}.hero-anim.d4{animation-delay:.48s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======= TOP BAR ======= -->
+<div class="topbar">
+  <div class="wrap">
+    <span>🌿 100% Natural &amp; Herbal Products</span><span class="dot">•</span>
+    <span>🚚 Nationwide Delivery</span><span class="dot">•</span>
+    <span>💵 Cash on Delivery</span>
+  </div>
+</div>
+
+<!-- ======= HEADER ======= -->
+<header id="header">
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="AK Organics home">
+      <img src="assets/logo.png" alt="AK Organics" style="height:52px;width:auto;mix-blend-mode:multiply">
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#bundles">Bundles</a>
+      <a href="#how-made">How It&rsquo;s Made</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#videos">Videos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20have%20a%20question%20about%20AK%20Organics%20products." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order Now
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<!-- ======= HERO ======= -->
+<section class="hero" id="home">
+  <div class="hero-leaf leaf-a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg></div>
+  <div class="hero-leaf leaf-b"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg></div>
+  <div class="hero-leaf leaf-c"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg></div>
+  <div class="wrap">
+    <div>
+      <span class="hero-eyebrow hero-anim">🌿 100% Organic • Handmade in Pakistan</span>
+      <h1 class="hero-anim d1">Nature&rsquo;s Goodness for <em>Healthy, Strong Hair</em></h1>
+      <p class="sub hero-anim d2">Slow-cooked herbal Hair Oil, a daily Hair Toner and a 9-herb Shampoo — made from real herbs, with no sulfate, no silicone and no shortcuts. Just nature, bottled with care.</p>
+      <div class="hero-cta hero-anim d3">
+        <a class="btn btn-olive" href="#shop">Shop Best Sellers</a>
+        <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20have%20a%20question%20about%20AK%20Organics%20products." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+      <div class="hero-points hero-anim d4">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Cash on Delivery</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Delivery Rs. 299</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Free Comb with Oil Combos</span>
+      </div>
+    </div>
+    <div class="hero-media hero-anim d2">
+      <div class="frame"><img src="assets/hero-trio.jpg" alt="AK Organics Hair Oil, Hair Shampoo and Hair Toner bottles in a garden" fetchpriority="high"></div>
+      <div class="chip chip-1"><span class="ic">🌿</span> 100% Organic Herbs</div>
+      <div class="chip chip-2"><span class="ic">🎁</span> Free Wooden Comb Gift</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= MARQUEE ======= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>100% Organic <i>✦</i> No Sulfate <i>✦</i> No Silicone <i>✦</i> No Parabens <i>✦</i> Slow-Cooked by Hand <i>✦</i> Cash on Delivery <i>✦</i> Free Wooden Comb with Oil Combos <i>✦</i> Nationwide Delivery <i>✦</i></span>
+  </div>
+</div>
+
+<!-- ======= TRUST ======= -->
+<section class="section" style="padding-top:56px;padding-bottom:8px">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-card reveal"><div class="ic">🌱</div><h3>Natural Ingredients</h3><p>Real herbs you can see — amla, rosemary, kalonji, onion &amp; more.</p></div>
+      <div class="trust-card reveal reveal-d1"><div class="ic">🚫</div><h3>No Harmful Chemicals</h3><p>No sulfate, no silicone, no salt, no artificial colour or fragrance.</p></div>
+      <div class="trust-card reveal reveal-d2"><div class="ic">🍲</div><h3>Slow-Cooked by Hand</h3><p>Herbs slow-cooked on a low flame — never factory-mixed.</p></div>
+      <div class="trust-card reveal reveal-d3"><div class="ic">🚚</div><h3>Nationwide Delivery</h3><p>Delivered across Pakistan with Cash on Delivery — Rs. 299 only.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= ROUTINE / CATEGORIES ======= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">The AK Routine</span>
+      <h2>Three Steps to Your Best Hair</h2>
+      <p>Our oil feeds your hair at night, the toner feeds it all day, and the shampoo cleanses without chemicals. Together, they are the complete routine.</p>
+    </div>
+    <div class="routine-grid">
+      <article class="routine-card reveal">
+        <img src="assets/shampoo-leaf.jpg" alt="AK Organics Hair Shampoo on a palm leaf" loading="lazy">
+        <span class="step">STEP 1 — CLEANSE</span>
+        <div class="rc-body"><h3>Herbal Shampoo</h3><p>9 herbs clean the scalp deeply — no sulfate, no dryness, no conditioner needed.</p><a href="#product-shampoo">Shop Shampoo →</a></div>
+      </article>
+      <article class="routine-card reveal reveal-d1">
+        <img src="assets/oil-main.jpg" alt="AK Organics Hair Oil bottle held in hand" loading="lazy">
+        <span class="step">STEP 2 — NOURISH</span>
+        <div class="rc-body"><h3>Hair Oil</h3><p>Slow-cooked with 10 powerful ingredients to stop hair fall and grow new baby hairs.</p><a href="#product-oil">Shop Hair Oil →</a></div>
+      </article>
+      <article class="routine-card reveal reveal-d2">
+        <img src="assets/toner-main.jpg" alt="AK Organics Hair Toner spray bottle" loading="lazy">
+        <span class="step">STEP 3 — DAILY FEED</span>
+        <div class="rc-body"><h3>Hair Toner</h3><p>A non-greasy daily spray that feeds roots all day — no washing needed.</p><a href="#product-toner">Shop Hair Toner →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= BEST SELLERS ======= -->
+<section class="section alt" id="shop">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Best Sellers</span>
+      <h2>Loved Across Pakistan</h2>
+      <p>Order any product in one tap — your order opens directly in WhatsApp. Pay cash when your parcel arrives.</p>
+    </div>
+    <div class="products-grid">
+      <article class="p-card reveal">
+        <div class="p-img"><img src="assets/oil-main.jpg" alt="AK Organics Hair Oil 125 ml" loading="lazy"><span class="p-tag">Best Seller</span></div>
+        <div class="p-body">
+          <span class="p-size">125 ml</span>
+          <h3>AK Organics Hair Oil</h3>
+          <p class="p-desc">Slow-cooked blend of mustard &amp; olive oil with rosemary, onion and kalonji. Stops hair fall, grows new baby hairs, makes hair long &amp; thick.</p>
+          <div class="p-price">Rs. 1,150 <small>+ Rs. 299 delivery</small></div>
+          <div class="p-actions">
+            <a class="btn btn-wa btn-sm" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Oil%20%28125%20ml%29%20-%20Rs.%201%2C150.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+            <a class="btn btn-ghost btn-sm" href="#product-oil">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="p-card reveal reveal-d1">
+        <div class="p-img"><img src="assets/shampoo-main.jpg" alt="AK Organics Hair Shampoo 200 ml" loading="lazy"><span class="p-tag">9 Herbs</span></div>
+        <div class="p-body">
+          <span class="p-size">200 ml</span>
+          <h3>AK Organics Hair Shampoo</h3>
+          <p class="p-desc">Amla, reetha, shikakai &amp; 6 more herbs. Cleans oil without drying, reduces dandruff and leaves hair so soft you skip the conditioner.</p>
+          <div class="p-price">Rs. 999 <small>+ Rs. 299 delivery</small></div>
+          <div class="p-actions">
+            <a class="btn btn-wa btn-sm" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Shampoo%20%28200%20ml%29%20-%20Rs.%20999.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+            <a class="btn btn-ghost btn-sm" href="#product-shampoo">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="p-card reveal reveal-d2">
+        <div class="p-img"><img src="assets/toner-main.jpg" alt="AK Organics Hair Toner 125 ml" loading="lazy"><span class="p-tag">Non-Greasy</span></div>
+        <div class="p-body">
+          <span class="p-size">125 ml</span>
+          <h3>AK Organics Hair Toner</h3>
+          <p class="p-desc">Rosemary, cloves, mustard seed &amp; cinnamon boiled and triple-strained. A daily, 100% non-oily spray for hair fall, thin hairlines &amp; oily scalps.</p>
+          <div class="p-price">Rs. 599 <small>+ Rs. 299 delivery</small></div>
+          <div class="p-actions">
+            <a class="btn btn-wa btn-sm" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Toner%20%28125%20ml%29%20-%20Rs.%20599.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+            <a class="btn btn-ghost btn-sm" href="#product-toner">Details</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PRODUCT DETAILS ======= -->
+<section class="section" id="products" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Inside Every Bottle</span>
+      <h2>Real Herbs. Real Recipes.</h2>
+      <p>Every ingredient is listed openly — because there is nothing to hide.</p>
+    </div>
+
+    <!-- HAIR OIL -->
+    <article class="detail" id="product-oil">
+      <div class="detail-media reveal">
+        <div class="main-img"><img src="assets/oil-main.jpg" alt="AK Organics Hair Oil held in front of a mirror with greenery" loading="lazy"></div>
+        <div class="detail-thumbs">
+          <img src="assets/duo-studio.jpg" alt="AK Organics Hair Oil and Hair Toner bottles" loading="lazy">
+          <img src="assets/gift-flatlay.jpg" alt="AK Organics Hair Oil and Toner with free wooden comb gift" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal reveal-d1">
+        <h3>Hair Oil</h3>
+        <div class="d-size">125 ml • 100% Organic • Slow-Cooked</div>
+        <p class="d-lead">Ten powerful ingredients, slow-cooked on a low flame — not factory-mixed. This is the oil our customers reorder again and again for hair fall and new growth.</p>
+        <div class="d-price"><b>Rs. 1,150</b><span>+ Rs. 299 delivery • Cash on Delivery</span></div>
+        <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Oil%20%28125%20ml%29%20-%20Rs.%201%2C150.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order Hair Oil on WhatsApp</a>
+        <ul class="why-list">
+          <li><span><b>Stops hair fall:</b> onion + kalonji + mustard strengthen the root.</span></li>
+          <li><span><b>Grows new baby hairs:</b> rosemary + ginger boost blood flow to the scalp.</span></li>
+          <li><span><b>Long &amp; thick:</b> olive oil + vitamin E nourish every strand from inside.</span></li>
+        </ul>
+        <div class="ing-grid">
+          <div class="ing"><b>Mustard Oil (Sarson)</b><span>The powerhouse of growth — increases scalp circulation, makes roots thick &amp; strong.</span></div>
+          <div class="ing"><b>Olive Oil (Zaitoon)</b><span>Deeply moisturizes dry scalp, stops dandruff and adds natural shine.</span></div>
+          <div class="ing"><b>Rosemary Oil &amp; Leaves</b><span>The #1 herb for new hair growth — known to regrow hair better than chemicals.</span></div>
+          <div class="ing"><b>Mustard Seeds</b><span>Rich in Omega-3 — stops premature greying and hair thinning.</span></div>
+          <div class="ing"><b>Ginger (Adrak)</b><span>Awakens sleeping hair follicles and fights scalp infection.</span></div>
+          <div class="ing"><b>Nigella Sativa (Kalonji)</b><span>The Sunnah cure — stops hair fall from the root and fills in bald patches.</span></div>
+          <div class="ing"><b>Onion (Pyaaz)</b><span>Full of sulfur, the building block of new hair — fastest for regrowth.</span></div>
+          <div class="ing"><b>Cloves (Laung)</b><span>Antiseptic that cleans the scalp, stops itching and smells amazing.</span></div>
+          <div class="ing"><b>Vitamin E</b><span>Repairs damaged, frizzy and chemically treated hair. Adds silkiness.</span></div>
+        </div>
+        <div class="promise">🤍 Our Promise — <b>Slow-cooked on low flame, not factory-mixed.</b> No artificial colour, no fragrance, no parabens.</div>
+        <div class="accordion">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">How to Use <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <ol>
+                <li>Take 2–3 spoons of warm oil.</li>
+                <li>Massage gently with fingertips for 5 minutes at night.</li>
+                <li>Leave overnight, wash in the morning.</li>
+                <li>Use 3 times a week for best results.</li>
+              </ol>
+            </div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">Get a FREE Wooden Comb <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <p>Order this Hair Oil together with the Shampoo or the Toner and a <b>wooden comb is FREE</b> with your parcel. See the <a href="#bundles" style="color:var(--olive);font-weight:800">Bundles</a> below.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SHAMPOO -->
+    <article class="detail" id="product-shampoo">
+      <div class="detail-media reveal">
+        <div class="main-img"><img src="assets/shampoo-main.jpg" alt="AK Organics Hair Shampoo on a wooden table with a wooden comb" loading="lazy"></div>
+        <div class="detail-thumbs">
+          <img src="assets/shampoo-leaf.jpg" alt="AK Organics Hair Shampoo lying on a green palm leaf" loading="lazy">
+          <img src="assets/customer-boy.jpg" alt="A young AK Organics customer holding the Hair Shampoo" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal reveal-d1">
+        <h3>Hair Shampoo</h3>
+        <div class="d-size">200 ml • 9 Herbs + Water • Nothing Else</div>
+        <p class="d-lead">Market shampoos are foam + chemicals — and more hair fall. Ours is real herbs: it cleans oil without making hair dry, reduces dandruff &amp; itching, and leaves hair so soft you don&rsquo;t need conditioner.</p>
+        <div class="d-price"><b>Rs. 999</b><span>+ Rs. 299 delivery • Cash on Delivery</span></div>
+        <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Shampoo%20%28200%20ml%29%20-%20Rs.%20999.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order Shampoo on WhatsApp</a>
+        <div class="ing-grid">
+          <div class="ing"><b>Amla (Gooseberry)</b><span>Natural vitamin C — makes hair black &amp; thick, stops premature greying.</span></div>
+          <div class="ing"><b>Reetha (Soapnut)</b><span>Nature&rsquo;s own foam — cleans the scalp deeply without any sulfate.</span></div>
+          <div class="ing"><b>Shikakai</b><span>The original conditioner — makes hair silky and detangle-free.</span></div>
+          <div class="ing"><b>Rosemary</b><span>Stimulates new growth and brings life to dull hair.</span></div>
+          <div class="ing"><b>Fenugreek Seeds (Methi Dana)</b><span>The best for dandruff and dry, itchy scalp.</span></div>
+          <div class="ing"><b>Black Seeds (Kalonji)</b><span>Sunnah ingredient that stops hair fall from the root.</span></div>
+          <div class="ing"><b>Cloves (Laung)</b><span>Adds shine, stops breakage and keeps the scalp fresh.</span></div>
+          <div class="ing"><b>Hibiscus (Gurhal Phool)</b><span>Repairs damaged hair and stops split ends — soft like a flower.</span></div>
+          <div class="ing"><b>Curry Leaves (Kari Patta)</b><span>The secret for long, black, ghana hair — rich in beta-keratin.</span></div>
+        </div>
+        <div class="promise">🤍 Our Promise — <b>No Sulfate (SLS), No Silicone, No Salt, No Artificial Colour.</b> Just 9 herbs + water. Safe for kids and colour-treated hair.</div>
+        <div class="accordion">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">How to Use <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <ol>
+                <li>Shake well before use — real herbs settle down.</li>
+                <li>Take a small amount, add a little water and lather on the scalp.</li>
+                <li>Massage for 2 minutes and rinse.</li>
+                <li>Use 2–3 times a week with your Oil + Toner routine.</li>
+              </ol>
+            </div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">Why Switch From Your Current Shampoo? <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <ul>
+                <li>Cleans oil without making hair dry.</li>
+                <li>Reduces dandruff &amp; itching.</li>
+                <li>Makes hair soft, so you don&rsquo;t need conditioner.</li>
+                <li>Works best with AK Organics Hair Oil and Hair Toner.</li>
+              </ul>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- TONER -->
+    <article class="detail" id="product-toner">
+      <div class="detail-media reveal">
+        <div class="main-img"><img src="assets/toner-main.jpg" alt="AK Organics Hair Toner spray bottle held in hand" loading="lazy"></div>
+        <div class="detail-thumbs">
+          <img src="assets/toner-hand.jpg" alt="AK Organics Hair Toner and Shampoo held outdoors" loading="lazy">
+          <img src="assets/duo-studio.jpg" alt="AK Organics Hair Oil and Hair Toner studio shot" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal reveal-d1">
+        <h3>Hair Toner</h3>
+        <div class="d-size">125 ml • Non-Greasy • Anti-Dandruff</div>
+        <p class="d-lead">Your oil feeds the hair at night — this toner feeds it all day. Four herbs boiled in purified water for hours and strained three times. No alcohol, no colour, no perfume.</p>
+        <div class="d-price"><b>Rs. 599</b><span>+ Rs. 299 delivery • Cash on Delivery</span></div>
+        <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20AK%20Organics%20Hair%20Toner%20%28125%20ml%29%20-%20Rs.%20599.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order Hair Toner on WhatsApp</a>
+        <ul class="why-list">
+          <li><span><b>Use it if you have:</b> hair fall, bald patches, a thin hairline, or an oily scalp that can&rsquo;t use oil daily.</span></li>
+          <li><span><b>The result:</b> less hair on your pillow, new baby hairs at the front, and a clean, fresh scalp.</span></li>
+          <li><span><b>Pro tip:</b> Oil 3× a week at night + Toner daily in the morning = the Fastest Growth Combo.</span></li>
+        </ul>
+        <div class="ing-grid">
+          <div class="ing"><b>Rosemary Leaves</b><span>The #1 clinically-known herb for hair growth — increases blood flow and grows new hair faster.</span></div>
+          <div class="ing"><b>Cloves (Laung)</b><span>Powerful antiseptic — stops dandruff &amp; itching, strengthens roots from inside.</span></div>
+          <div class="ing"><b>Mustard Seeds (Sarson Beej)</b><span>Rich in biotin &amp; zinc — stops premature greying and makes hair thick.</span></div>
+          <div class="ing"><b>Cinnamon (Dalchini)</b><span>Natural stimulator — warms the scalp, brings nutrients to roots, prevents breakage.</span></div>
+        </div>
+        <div class="promise">🤍 Our Promise — <b>Boiled for hours, strained three times.</b> No alcohol, no colour, no perfume. 100% non-oily, so you can go out right after.</div>
+        <div class="accordion">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">How to Use <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <ol>
+                <li>Spray directly on scalp roots (not on hair length).</li>
+                <li>Massage 1 minute with fingertips.</li>
+                <li>Do not wash — let it absorb.</li>
+                <li>Use every day, morning or night.</li>
+              </ol>
+            </div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">Label Directions <span class="chev">▾</span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">
+              <p>Apply on scalp, massage for 3–5 minutes. No need to wash. Promotes hair growth, reduces hair fall, moisturises dry scalp — non-greasy and anti-dandruff.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======= GIFT BANNER ======= -->
+<section class="section" style="padding-top:10px">
+  <div class="wrap">
+    <div class="gift reveal">
+      <div class="gift-body">
+        <span class="kicker">🎁 Free Gift Offer</span>
+        <h2>A Wooden Comb, FREE With Your Oil Combo</h2>
+        <p>Order the Hair Oil together with the Shampoo <b>or</b> the Toner, and a gentle wooden comb is added to your parcel — absolutely free. Wooden combs glide through hair without static or breakage, the perfect partner for your new routine.</p>
+        <a class="btn" href="#bundles">See Combos &amp; Prices</a>
+      </div>
+      <img src="assets/gift-flatlay.jpg" alt="AK Organics Hair Oil and Toner with the free wooden comb gift and thank-you card" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ======= BUNDLES ======= -->
+<section class="section alt" id="bundles">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Bundles</span>
+      <h2>Better Together — Save More With Bundles</h2>
+      <p>One parcel, one delivery charge of Rs. 299. Pay cash on delivery.</p>
+    </div>
+    <div class="bundles-grid">
+      <article class="b-card reveal">
+        <span class="b-flag">🎁 FREE COMB</span>
+        <img src="assets/shampoo-leaf.jpg" alt="AK Organics Hair Shampoo on a palm leaf with wooden comb" loading="lazy">
+        <div class="b-body">
+          <h3>Nourish &amp; Cleanse Duo</h3>
+          <ul class="b-inc">
+            <li>Hair Oil — 125 ml</li>
+            <li>Hair Shampoo — 200 ml</li>
+            <li class="gift-line">🎁 FREE wooden comb included</li>
+          </ul>
+          <div class="b-price">Rs. 2,149<small>+ Rs. 299 delivery • COD available</small></div>
+          <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20the%20AK%20Organics%20Bundle%3A%20Hair%20Oil%20%2B%20Hair%20Shampoo%20-%20Rs.%202%2C149%20%28with%20FREE%20wooden%20comb%29.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order This Bundle</a>
+        </div>
+      </article>
+      <article class="b-card reveal reveal-d1">
+        <span class="b-flag">🎁 FREE COMB</span>
+        <img src="assets/duo-studio.jpg" alt="AK Organics Hair Oil and Hair Toner bottles" loading="lazy">
+        <div class="b-body">
+          <h3>Fastest Growth Combo</h3>
+          <ul class="b-inc">
+            <li>Hair Oil — 125 ml (3× a week, at night)</li>
+            <li>Hair Toner — 125 ml (daily, in the morning)</li>
+            <li class="gift-line">🎁 FREE wooden comb included</li>
+          </ul>
+          <div class="b-price">Rs. 1,749<small>+ Rs. 299 delivery • COD available</small></div>
+          <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20the%20AK%20Organics%20Bundle%3A%20Hair%20Oil%20%2B%20Hair%20Toner%20-%20Rs.%201%2C749%20%28with%20FREE%20wooden%20comb%29.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order This Bundle</a>
+        </div>
+      </article>
+      <article class="b-card featured reveal reveal-d2">
+        <span class="b-flag">⭐ COMPLETE ROUTINE</span>
+        <img src="assets/trio-marble.jpg" alt="The complete AK Organics trio — Hair Oil, Hair Shampoo and Hair Toner" loading="lazy">
+        <div class="b-body">
+          <h3>The Complete Trio</h3>
+          <ul class="b-inc">
+            <li>Hair Oil — 125 ml</li>
+            <li>Hair Shampoo — 200 ml</li>
+            <li>Hair Toner — 125 ml</li>
+            <li>The full 3-step AK routine in one parcel</li>
+          </ul>
+          <div class="b-price">Rs. 2,748<small>+ Rs. 299 delivery • COD available</small></div>
+          <a class="btn btn-wa" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20the%20AK%20Organics%20Complete%20Trio%3A%20Hair%20Oil%20%2B%20Hair%20Shampoo%20%2B%20Hair%20Toner%20-%20Rs.%202%2C748.%20Please%20confirm%20my%20order." target="_blank" rel="noopener">Order The Trio</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= HOW IT'S MADE ======= -->
+<section class="section" id="how-made">
+  <div class="wrap">
+    <div class="made-grid">
+      <div class="made-copy reveal">
+        <span class="kicker" style="color:var(--gold);font-weight:800;letter-spacing:.28em;font-size:12.5px;text-transform:uppercase">From Our Kitchen, Not a Factory</span>
+        <h2>How It&rsquo;s Made</h2>
+        <p>No machines rushing, no factory mixing. Every batch of AK Organics starts as raw herbs — the same amla, reetha, rosemary and kalonji you can see in our bowls — and is cooked slowly, by hand, the way these recipes have always been made.</p>
+        <ul class="made-steps">
+          <li><span class="n">1</span><div><b>Real herbs, measured by hand</b><span>Up to 10 natural ingredients go into the oil; 9 herbs into the shampoo; 4 into the toner.</span></div></li>
+          <li><span class="n">2</span><div><b>Slow-cooked on a low flame</b><span>The oil simmers gently so the herbs release everything they have. The toner is boiled for hours in purified water.</span></div></li>
+          <li><span class="n">3</span><div><b>Strained &amp; bottled with care</b><span>The toner is strained three times. Nothing artificial is added — no colour, no perfume, no parabens.</span></div></li>
+        </ul>
+      </div>
+      <div class="made-media reveal reveal-d1">
+        <figure><img src="assets/herbs-bowls.jpg" alt="Bowls of raw herbs used in AK Organics products" loading="lazy"><figcaption>The raw herbs, before cooking</figcaption></figure>
+        <figure><video src="assets/video2-oil-making.mp4" poster="assets/video2-oil-making-poster.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Making AK Organics hair oil"></video><figcaption>Herbs going into the oil</figcaption></figure>
+        <figure><video src="assets/video3-oil-simmering.mp4" poster="assets/video3-oil-simmering-poster.jpg" autoplay muted loop playsinline controls preload="none" aria-label="AK Organics oil simmering"></video><figcaption>Slow-cooking on a low flame</figcaption></figure>
+        <figure><img src="assets/vanity.jpg" alt="AK Organics bottles ready with a thank-you card" loading="lazy"><figcaption>Packed with a thank-you card</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= REVIEWS ======= -->
+<section class="section alt" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Customer Reviews</span>
+      <h2>What Our Customers Say</h2>
+      <p>Real messages from real customers, shared with us on Instagram.</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="r-card reveal">
+        <div class="q">&ldquo;</div>
+        <p>My hair was falling a lot, so I ordered this oil. After using it for just a few days, I started seeing results. Now my hair doesn&rsquo;t fall anymore.</p>
+        <div class="r-who"><span class="r-ava">M</span><div><b>Moazzam Ali</b><span>Hair Oil</span></div></div>
+      </article>
+      <article class="r-card reveal reveal-d1">
+        <div class="q">&ldquo;</div>
+        <p>I used the oil and toner for just 2 days, and honestly, the results have been amazing! My hair become smooth and silky. They look more fresh and healthy than before and even the dryness has reduced. I&rsquo;m really impressed with how quickly it started working. Definitely recommending this to others!</p>
+        <div class="r-who"><span class="r-ava">M</span><div><b>Mishal Arshad</b><span>Hair Oil + Hair Toner</span></div></div>
+      </article>
+      <article class="r-card reveal reveal-d2">
+        <div class="q">&ldquo;</div>
+        <p>I&rsquo;m obsessed with this organic hair oil and toner duo! The oil deeply nourishes my locks, leaving them silky, manageable, and full of shine. The toner perfectly balances my scalp, reducing irritation and frizz. Together, they leave my hair feeling healthy, vibrant, and full of life. I&rsquo;ve noticed a significant reduction in breakage, dryness, and frizz — perfect for sensitive scalps. Give this duo a try; your hair will thank you!</p>
+        <div class="r-who"><span class="r-ava">A</span><div><b>Aimah</b><span>Hair Oil + Hair Toner</span></div></div>
+      </article>
+      <article class="r-card reveal">
+        <div class="q">&ldquo;</div>
+        <p>I recently used the hair toner and oil combo, and I&rsquo;m impressed with the results. The toner helped correct my brassy tones, and the oil left my hair feeling soft and silky.</p>
+        <div class="r-who"><span class="r-ava">S</span><div><b>stricist_yesh</b><span>Hair Toner + Hair Oil</span></div></div>
+      </article>
+      <article class="r-card reveal reveal-d1">
+        <div class="q">&ldquo;</div>
+        <p>Best oil for all hair problems.</p>
+        <div class="r-who"><span class="r-ava">R</span><div><b>Rameen Khalid</b><span>Hair Oil</span></div></div>
+      </article>
+      <article class="r-card reveal reveal-d2">
+        <div class="q">&ldquo;</div>
+        <p>Received my order — amazing product, will order again in Sha Allah.</p>
+        <div class="r-who"><span class="r-ava">W</span><div><b>Waqia Faisal</b><span>Verified Order</span></div></div>
+      </article>
+      <article class="r-card reveal">
+        <div class="q">&ldquo;</div>
+        <p>Very nice, very effective.</p>
+        <div class="r-who"><span class="r-ava">A</span><div><b>Abdullah Butt</b><span>Hair Toner</span></div></div>
+      </article>
+      <article class="r-card reveal reveal-d1">
+        <div class="q">&ldquo;</div>
+        <p>Honestly, both of these products are really good — definitely recommend.</p>
+        <div class="r-who"><span class="r-ava">💚</span><div><b>AK Organics Customer</b><span>Hair Toner + Hair Oil</span></div></div>
+      </article>
+      <article class="r-card r-photo reveal reveal-d2">
+        <img src="assets/customer-boy.jpg" alt="A happy young customer holding AK Organics Hair Shampoo" loading="lazy">
+        <div class="cap">📸 A happy young customer with his AK Organics Shampoo — safe for kids too.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======= FEEDBACK SCREENSHOTS ======= -->
+<section class="section" id="feedback-shots" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Real Feedback</span>
+      <h2>Customer Feedback — Asli Screenshots 📸</h2>
+      <p>Ye hamare Instagram DMs ke asal screenshots hain — koi edit nahi, jo customers ne likha wahi hai.</p>
+    </div>
+    <style>
+      .fb-row{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+      .fb-row figure{flex:0 0 auto;width:min(280px,78vw);scroll-snap-align:start;margin:0}
+      .fb-row img{width:100%;height:auto;border-radius:18px;box-shadow:0 10px 30px rgba(60,66,50,.18);border:1px solid rgba(90,98,72,.15);display:block}
+      .fb-row figcaption{text-align:center;font-weight:700;color:var(--olive-deep);margin-top:10px;font-size:15px}
+    </style>
+    <div class="fb-row reveal">
+      <figure><img src="assets/feedback-moazzam.jpg" alt="Moazzam Ali ka feedback screenshot — Hair Oil" loading="lazy"><figcaption>Moazzam Ali — Hair Oil</figcaption></figure>
+      <figure><img src="assets/feedback-mishal.jpg" alt="Mishal Arshad ka feedback screenshot — Oil + Toner" loading="lazy"><figcaption>Mishal Arshad — Oil + Toner</figcaption></figure>
+      <figure><img src="assets/feedback-aimah.jpg" alt="Aimah ka feedback screenshot — Oil + Toner duo" loading="lazy"><figcaption>Aimah — Oil + Toner Duo</figcaption></figure>
+      <figure><img src="assets/feedback-stricist.jpg" alt="stricist_yesh ka feedback screenshot — Toner + Oil combo" loading="lazy"><figcaption>stricist_yesh — Toner + Oil</figcaption></figure>
+      <figure><img src="assets/feedback-rameen.jpg" alt="Rameen Khalid ka feedback screenshot — Hair Oil" loading="lazy"><figcaption>Rameen Khalid — Hair Oil</figcaption></figure>
+      <figure><img src="assets/feedback-waqia.jpg" alt="Waqia Faisal ka feedback screenshot" loading="lazy"><figcaption>Waqia Faisal</figcaption></figure>
+      <figure><img src="assets/feedback-abdullah.jpg" alt="Abdullah Butt ka feedback screenshot — Hair Toner" loading="lazy"><figcaption>Abdullah Butt — Hair Toner</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======= VIDEOS ======= -->
+<section class="section" id="videos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Watch</span>
+      <h2>As Seen on TikTok</h2>
+      <p>Unboxings, behind-the-scenes and our herbs in action. Follow us at <a href="https://www.tiktok.com/@akorganics.pk" target="_blank" rel="noopener" style="color:var(--olive);font-weight:800">@akorganics.pk</a> for more.</p>
+    </div>
+    <div class="videos-grid">
+      <div class="v-card reveal">
+        <video src="assets/video1-unboxing.mp4" poster="assets/video1-unboxing-poster.jpg" controls preload="none" playsinline aria-label="Unboxing an AK Organics parcel"></video>
+        <div class="v-cap">📦 Unboxing an AK parcel</div>
+      </div>
+      <div class="v-card reveal reveal-d1">
+        <video src="assets/video2-oil-making.mp4" poster="assets/video2-oil-making-poster.jpg" controls preload="none" playsinline aria-label="Making AK Organics hair oil"></video>
+        <div class="v-cap">🍲 Making the hair oil</div>
+      </div>
+      <div class="v-card reveal reveal-d2">
+        <video src="assets/video3-oil-simmering.mp4" poster="assets/video3-oil-simmering-poster.jpg" controls preload="none" playsinline aria-label="AK Organics oil slow cooking"></video>
+        <div class="v-cap">🔥 Slow-cooked, never rushed</div>
+      </div>
+      <div class="v-card reveal reveal-d3">
+        <video src="assets/video4-herbs.mp4" poster="assets/video4-herbs-poster.jpg" controls preload="none" playsinline aria-label="The herbs used in AK Organics"></video>
+        <div class="v-cap">🌿 The herbs behind it all</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= HOW TO ORDER ======= -->
+<section class="section alt" id="order">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Easy Ordering</span>
+      <h2>Order in Under a Minute</h2>
+      <p>No accounts, no cards, no fuss.</p>
+    </div>
+    <div class="order-steps">
+      <div class="o-step reveal"><div class="n">🛍️</div><h3>1. Pick Your Product</h3><p>Choose a single product or a money-saving bundle from above.</p></div>
+      <div class="o-step reveal reveal-d1"><div class="n">💬</div><h3>2. Tap &ldquo;Order on WhatsApp&rdquo;</h3><p>Your order message is already written — just press send on WhatsApp (0332 2409998).</p></div>
+      <div class="o-step reveal reveal-d2"><div class="n">💵</div><h3>3. Pay Cash on Delivery</h3><p>Hum poore Pakistan mein deliver karte hain. Parcel milne par total raqam cash ada karein — product ki qeemat + Rs. 299 delivery charges. Koi advance payment nahi.</p></div>
+    </div>
+    <div class="reveal" style="margin-top:22px;background:#fff;border:1.5px dashed var(--olive);border-radius:16px;padding:16px 20px;text-align:center">
+      <b style="color:var(--olive-deep)">🚚 Delivery Charges: Rs. 299</b>
+      <span style="opacity:.85"> — Ye charges customer ko pay karne hote hain, product ki qeemat ke ilawa. Misal: Hair Oil ka total bill = Rs. 1,150 + Rs. 299 = <b>Rs. 1,449</b>, jo aap Cash on Delivery par parcel milne par ada karein ge.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a class="logo" href="#home" style="color:#fff">
+          <span style="background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex"><img src="assets/logo.png" alt="AK Organics" style="height:46px;width:auto"></span>
+        </a>
+        <p>100% organic hair care, handmade in Pakistan. Slow-cooked herbal oil, a daily herbal toner and a 9-herb shampoo — clean beauty, real results.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/akorganics.pk" target="_blank" rel="noopener" aria-label="AK Organics on Instagram"><svg viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><line x1="17.4" y1="6.6" x2="17.41" y2="6.6" stroke-width="2.6"/></svg></a>
+          <a href="https://www.tiktok.com/@akorganics.pk" target="_blank" rel="noopener" aria-label="AK Organics on TikTok"><svg viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="3"/><circle cx="17.5" cy="16" r="3"/></svg></a>
+          <a href="https://www.facebook.com/share/18eKXQhzFf/" target="_blank" rel="noopener" aria-label="AK Organics on Facebook"><svg viewBox="0 0 24 24"><path fill="#fff" d="M13.6 21v-6.9h2.3l.35-2.7H13.6V9.7c0-.78.22-1.3 1.33-1.3h1.43V5.98c-.25-.03-1.1-.11-2.08-.11-2.06 0-3.47 1.26-3.47 3.56v1.97H8.5v2.7h2.31V21h2.79z"/></svg></a>
+          <a href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20have%20a%20question%20about%20AK%20Organics%20products." target="_blank" rel="noopener" aria-label="AK Organics on WhatsApp"><svg viewBox="0 0 24 24"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul class="f-links">
+          <li><a href="#product-oil">Hair Oil — Rs. 1,150</a></li>
+          <li><a href="#product-shampoo">Hair Shampoo — Rs. 999</a></li>
+          <li><a href="#product-toner">Hair Toner — Rs. 599</a></li>
+          <li><a href="#bundles">Bundles &amp; Free Comb</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="f-links">
+          <li><a href="#how-made">How It&rsquo;s Made</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#order">How to Order</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact &amp; Follow</h4>
+        <ul class="f-links">
+          <li><a href="https://wa.me/923322409998" target="_blank" rel="noopener">WhatsApp: 0332 2409998</a></li>
+          <li><a href="https://www.instagram.com/akorganics.pk" target="_blank" rel="noopener">Instagram: @akorganics.pk</a></li>
+          <li><a href="https://www.tiktok.com/@akorganics.pk" target="_blank" rel="noopener">TikTok: @akorganics.pk</a></li>
+          <li><a href="https://www.facebook.com/share/18eKXQhzFf/" target="_blank" rel="noopener">Facebook: AK Organics</a></li>
+          <li><span style="opacity:.85;font-size:15px">Delivery: Rs. 299 • Cash on Delivery</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">© 2026 AK Organics — 100% Organic Hair Care, Made in Pakistan 🌿</div>
+  </div>
+</footer>
+
+<!-- ======= FLOATING WHATSAPP ======= -->
+<a class="wa-float" href="https://wa.me/923322409998?text=Assalam%20o%20Alaikum%21%20I%20have%20a%20question%20about%20AK%20Organics%20products." target="_blank" rel="noopener" aria-label="Chat with AK Organics on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// duplicate marquee content for a seamless loop
+(function(){
+  var t = document.getElementById('marqueeTrack');
+  t.innerHTML += t.innerHTML;
+})();
+
+// sticky header shadow
+var header = document.getElementById('header');
+addEventListener('scroll', function(){
+  header.classList.toggle('scrolled', scrollY > 8);
+}, {passive:true});
+
+// mobile nav
+var burger = document.getElementById('burger');
+var navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+navLinks.addEventListener('click', function(e){
+  if(e.target.tagName === 'A') navLinks.classList.remove('open');
+});
+
+// scroll reveal
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+}, {threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+// accordion
+document.querySelectorAll('.acc-item').forEach(function(item){
+  var btn = item.querySelector('.acc-btn');
+  var panel = item.querySelector('.acc-panel');
+  btn.addEventListener('click', function(){
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+  });
+});
+
+// pause off-screen autoplay videos to save data/battery
+var vio = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    var v = en.target;
+    if(en.isIntersecting){ v.play().catch(function(){}); } else { v.pause(); }
+  });
+}, {threshold:.25});
+document.querySelectorAll('.made-media video').forEach(function(v){ vio.observe(v); });
+</script>
+</body>
+</html>
